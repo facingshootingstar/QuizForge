@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>QuizForge — Interactive Quiz App</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app" id="app">
+    <div class="start-screen" id="start-screen">
+        <h1>🧠 Quiz<span class="accent">Forge</span></h1>
+        <p>Test your programming knowledge</p>
+        <select id="category" class="select"><option value="js">JavaScript</option><option value="python">Python</option><option value="web">Web Dev</option><option value="cs">Computer Science</option></select>
+        <button class="btn btn-primary btn-lg" onclick="startQuiz()">Start Quiz</button>
+    </div>
+    <div class="quiz-screen" id="quiz-screen" style="display:none">
+        <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+        <div class="quiz-header"><span id="question-num">1/10</span><span id="score-display">Score: 0</span><span id="timer">⏱️ 15</span></div>
+        <div class="question" id="question"></div>
+        <div class="options" id="options"></div>
+        <div class="explanation" id="explanation" style="display:none"></div>
+        <button class="btn btn-primary full" id="next-btn" onclick="nextQuestion()" style="display:none">Next →</button>
+    </div>
+    <div class="result-screen" id="result-screen" style="display:none">
+        <h2 id="result-emoji">🎉</h2>
+        <h2 id="result-title">Great Job!</h2>
+        <div class="result-score" id="result-score">0/10</div>
+        <div class="result-pct" id="result-pct">0%</div>
+        <button class="btn btn-primary btn-lg" onclick="location.reload()">Try Again</button>
+    </div>
+</div>
+<script src="app.js"></script>
+</body></html>
